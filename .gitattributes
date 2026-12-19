@@ -1,1 +1,14 @@
 patches/*.patch whitespace=-space-before-tab
+packages/db/src/migrations/0466_drop_project_environment.sql text eol=lf
+packages/db/src/migrations/0467_fair_human_torch.sql text eol=lf
+packages/paperclip-runner/src/providers/grok/launcher.cjs text eol=lf
+packages/paperclip-runner/src/drivers/acpx/generated-profiles.ts text eol=lf
+packages/paperclip-runner/runner/crates/runner-core/src/generated_acpx_profiles.rs text eol=lf
+packages/paperclip-runner/src/protocol/generated/schema-bundle.ts text eol=lf
+packages/paperclip-runner/src/protocol/generated/standalone-validators.ts text eol=lf
+packages/paperclip-runner/src/drivers/acpx/generated-sidecar-contract.ts text eol=lf
+packages/paperclip-runner/runner/crates/runner-core/src/generated_acpx_sidecar_contract.rs text eol=lf
+packages/paperclip-runner/src/contracts/generated-runtime-context-contract.ts text eol=lf
+packages/paperclip-runner/src/contracts/provider-failure.generated.ts text eol=lf
+packages/shared/src/antigravity-models.generated.ts text eol=lf
+packages/shared/src/provider-failure.generated.ts text eol=lf
